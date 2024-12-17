@@ -18,7 +18,10 @@ The order adjustment should "converge" to a balanced pool state, so we could rec
 
 Here is the data table for a Mock 50:50 ETH<>USD Pool with ETH/USD price at 3000:1 (however I believe the results to be independent of the prices/tokens). Left column showing initial pool imbalance (%) and right column showing adjusted pool imbalance (%) after cow order has been applied.
 
-<img src="https://github.com/user-attachments/assets/8ad6424a-c393-4cd7-9cbe-20ebd6dd3df3" alt="DataPointsPlot" width="50%">
+
+
+
+<details><summary>Raw Table Data</summary>
 
 | Initial | Adjusted |
 |---------|---------|
@@ -51,8 +54,9 @@ Here is the data table for a Mock 50:50 ETH<>USD Pool with ETH/USD price at 3000
 | 99.00   | 96.07   |
 
 
+</details>
 
-
+<img src="https://github.com/user-attachments/assets/8ad6424a-c393-4cd7-9cbe-20ebd6dd3df3" alt="DataPointsPlot" width="50%">
 
 
 
