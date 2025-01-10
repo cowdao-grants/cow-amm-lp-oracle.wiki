@@ -10,4 +10,12 @@ Could be an issue for non-standard ERC20s whose decimals can change. more contex
 
 The Oracle Deployment currently reverts on tokens with > 18 decimals. This could potentially be adjusted upon request.
 
+### 4. **Remove BCoWHelper in Favour of internal arithmetic**
+
+This offered a substantial gas savings, but required import of an alternate floating point arithmetic library: [solmate/SignedWadMath](https://github.com/transmissions11/solmate). We already had a test harness using BCoWHelper that still passed after the transition. https://github.com/lumoswiz/cow-amm-lp-oracle/pull/30.
+
+
+
+
+
 
